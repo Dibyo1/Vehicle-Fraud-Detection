@@ -1,0 +1,15 @@
+{
+  "name": "vehicle-fraud-detection",
+  "version": "1.0.0",
+  "description": "AI-Powered Vehicle Fraud Detection System",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"python -m uvicorn api.main:app --host 0.0.0.0 --port 8000 --reload\" \"cd web && bun dev\"",
+    "install:all": "pip install -r requirements.txt && cd web && bun install",
+    "backend": "python -m uvicorn api.main:app --host 0.0.0.0 --port 8000 --reload",
+    "frontend": "cd web && bun dev"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

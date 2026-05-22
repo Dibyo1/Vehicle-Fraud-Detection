@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic[email]
+joblib
+pandas
+scikit-learn
+python-jose[cryptography]
+bcrypt
+python-multipart
